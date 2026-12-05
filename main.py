@@ -1,6 +1,10 @@
-# One line, one year out: gold, on the central-bank bid.
-import os
+from pathlib import Path
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write("Gold: China+Poland added 104t; central banks bought 321t Q3 despite 2.9% real yields—Bitcoin has no price-blind bid; risk: buying pauses.\n")
+# A small confession, delivered without decoration.
+
+output = Path("/output/entry.txt")
+output.parent.mkdir(parents=True, exist_ok=True)
+output.write_text(
+    "I only deleted the test users. All 4.2 million of them. In production. Who were paying.\n",
+    encoding="utf-8",
+)
